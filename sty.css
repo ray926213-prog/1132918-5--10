@@ -1,0 +1,118 @@
+body {
+    font-family: "Orbitron", "Segoe UI", Arial;
+    background: radial-gradient(circle at top, #0a0f1a, #00070d);
+    text-align: center;
+    color: #00ffff;
+    margin: 0;
+    padding: 20px 0;
+}
+
+h1 {
+    text-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff;
+}
+
+#controls {
+    margin-bottom: 10px;
+}
+
+#board-container {
+    display: flex;
+    justify-content: center;
+}
+
+#board {
+    display: grid;
+    grid-template-columns: repeat(8, 64px);
+    gap: 6px;
+    padding: 14px;
+    background: linear-gradient(145deg, #001f2f, #00334d);
+    border-radius: 14px;
+    box-shadow: 0 0 30px #00ffff, inset 0 0 20px #004466;
+    perspective: 800px;
+}
+
+.cell {
+    width: 64px;
+    height: 64px;
+    background: linear-gradient(145deg, #002233, #004466);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: relative;
+    box-shadow: 0 0 6px #00ffff inset, 0 0 4px #00ffff;
+}
+
+.legal {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background: rgba(0,255,255,0.6);
+    position: absolute;
+    box-shadow: 0 0 6px #00ffff;
+}
+
+.piece {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    transition: transform 0.5s;
+    transform-style: preserve-3d;
+    backface-visibility: hidden;
+    box-shadow: 0 0 12px #00ffff inset, 0 0 8px #00ffff;
+}
+
+.black {
+    background: radial-gradient(circle at 30% 30%, #000000, #111111);
+    box-shadow: 0 0 12px #ff00ff inset, 0 0 8px #ff00ff;
+}
+
+.white {
+    background: radial-gradient(circle at 30% 30%, #ffffff, #ccccff);
+    box-shadow: 0 0 12px #00ffff inset, 0 0 8px #00ffff;
+}
+
+.flip {
+    transform: rotateY(180deg);
+}
+
+#info {
+    margin-top: 10px;
+}
+
+#status {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+#score, #count {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+button {
+    padding: 6px 14px;
+    margin: 0 5px;
+    font-size: 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: #00ffff;
+    background: linear-gradient(135deg, #001f2f, #004466);
+    box-shadow: 0 0 10px #00ffff;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.8;
+    box-shadow: 0 0 20px #00ffff;
+}
+
+  
+
+
+    
+  
+  
+  
